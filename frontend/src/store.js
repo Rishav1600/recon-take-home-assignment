@@ -1,0 +1,1 @@
+import {create} from 'zustand'; export const useStore=create(s=>({history:[],add:(q,r)=>s.set({history:[...s.history,{q,r}]})}));

@@ -1,0 +1,1 @@
+Frontend: Vite + React + Zustand (state) + TanStack Query (API calls). Beui Pro components can be dropped into App.jsx - layout uses plain styled divs so it runs without a paid Beui Pro token.

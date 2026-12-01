@@ -1,0 +1,8 @@
+{
+  "pages": [
+    {"id":"release-policy","title":"Release Policy","content":"Friday releases need a sign-off from whoever is on call. No merge to main on Friday without on-call sign-off. No deploys after 4pm on Friday unless it is a sev-1 rollback."},
+    {"id":"oncall","title":"On-call Rota","content":"This week on-call: Priya (primary), Arjun (secondary). Contact on-call in #eng-oncall before any Friday release."},
+    {"id":"billing","title":"Billing - Critical System","content":"Billing is a tier-1 critical system. Any change to billing needs a second reviewer and a rollback plan."},
+    {"id":"goals","title":"Northwind Goals Q1","content":"Goals: 1) No billing outage. 2) Ship small, reviewable PRs. 3) Learn, don't just ship - every AI answer should explain why."}
+  ]
+}
